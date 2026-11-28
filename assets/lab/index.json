@@ -1,8 +1,21 @@
 {
  "kind": "reinpay-lab-index",
  "version": 1,
- "updated": "2026-11-28T19:56:53.511Z",
+ "updated": "2026-11-28T20:52:52.943Z",
  "runs": [
+  {
+   "file": "20261128T2052Z.json",
+   "at": "2026-11-28T20:52:52.894Z",
+   "block": "125285091",
+   "totals": {
+    "paid": 8,
+    "held": 4,
+    "blocked": 23,
+    "void": 0
+   },
+   "grid": "bpbbppp|bpbbhbp|bpbbhbp|bhbbbbh|bbbbbbb",
+   "sha256": "3a56eb462e59308921eed98071e1ace70fca9adf13a5c463911425afd8ef6af4"
+  },
   {
    "file": "20261128T1956Z.json",
    "at": "2026-11-28T19:56:53.466Z",
