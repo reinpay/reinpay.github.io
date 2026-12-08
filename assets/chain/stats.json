@@ -1,10 +1,10 @@
 {
  "kind": "reinpay-chain-stats",
  "version": 1,
- "at": "2026-12-08T00:57:23.282Z",
+ "at": "2026-12-08T02:21:50.813Z",
  "chain": "Robinhood Chain mainnet",
  "chainId": 4663,
- "block": 132684130,
+ "block": 132731498,
  "token": "0x17c4735e9da7f1eeb76d1cc17c2f196f38de64b3",
  "decimals": 18,
  "totalSupply": "1000000000000000000000000000",
@@ -12,7 +12,7 @@
  "burned": "19834624417678547356458468",
  "burnedPct": 1.9834,
  "circulating": "980165375582321452643541532",
- "holders": 63,
+ "holders": 62,
  "logsMatchContract": true,
  "burns": [
   {
