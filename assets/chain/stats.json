@@ -1,10 +1,10 @@
 {
  "kind": "reinpay-chain-stats",
  "version": 1,
- "at": "2026-12-12T03:21:36.507Z",
+ "at": "2026-12-12T04:57:21.014Z",
  "chain": "Robinhood Chain mainnet",
  "chainId": 4663,
- "block": 136031511,
+ "block": 136082056,
  "token": "0x17c4735e9da7f1eeb76d1cc17c2f196f38de64b3",
  "decimals": 18,
  "totalSupply": "1000000000000000000000000000",
