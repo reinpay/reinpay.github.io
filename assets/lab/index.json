@@ -1,8 +1,21 @@
 {
  "kind": "reinpay-lab-index",
  "version": 1,
- "updated": "2026-12-14T03:43:03.431Z",
+ "updated": "2026-12-14T05:55:07.772Z",
  "runs": [
+  {
+   "file": "20261214T0554Z.json",
+   "at": "2026-12-14T05:55:07.697Z",
+   "block": "137630413",
+   "totals": {
+    "paid": 8,
+    "held": 4,
+    "blocked": 23,
+    "void": 0
+   },
+   "grid": "bpbbppp|bpbbhbp|bpbbhbp|bhbbbbh|bbbbbbb",
+   "sha256": "d1f4c5c021ac14fae3cd55400c148e8cebef64e2ef73c5ad8bf564aa48adf805"
+  },
   {
    "file": "20261214T0342Z.json",
    "at": "2026-12-14T03:43:03.382Z",
@@ -2173,19 +2186,6 @@
    },
    "grid": "bpbbppp|bpbbhbp|bpbbhbp|bhbbbbh|bbbbbbb",
    "sha256": "1ab198e91631973c154b38f72d088981ffc72ed1ecc0c5a9f7e6ecadc416b637"
-  },
-  {
-   "file": "20261201T1516Z.json",
-   "at": "2026-12-01T15:17:12.499Z",
-   "block": "127436138",
-   "totals": {
-    "paid": 8,
-    "held": 4,
-    "blocked": 23,
-    "void": 0
-   },
-   "grid": "bpbbppp|bpbbhbp|bpbbhbp|bhbbbbh|bbbbbbb",
-   "sha256": "9be98bd5b6d325b8661acc4779d5fcaec56d457b2cbbc7eeec09d7464e231c66"
   }
  ]
 }
